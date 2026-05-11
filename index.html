@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-labelledby="game-title">
+      <section class="panel">
+        <p class="eyebrow">Miniature Adventure</p>
+        <h1 id="game-title">Classic Snake</h1>
+        <p class="instructions">
+          Eat the food, avoid the walls, and do not run into yourself. Use arrow keys or WASD.
+        </p>
+
+        <div class="stats" aria-live="polite">
+          <span>Score: <strong id="score">0</strong></span>
+          <span id="status">Ready</span>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="Snake game board"></div>
+
+        <div class="actions">
+          <button id="restart" type="button">Restart</button>
+          <button id="pause" type="button">Pause</button>
+        </div>
+
+        <div class="controls" aria-label="On-screen controls">
+          <button type="button" data-direction="up" aria-label="Move up">↑</button>
+          <div>
+            <button type="button" data-direction="left" aria-label="Move left">←</button>
+            <button type="button" data-direction="down" aria-label="Move down">↓</button>
+            <button type="button" data-direction="right" aria-label="Move right">→</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
